@@ -1,0 +1,347 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/level_editor.gd" id="1_ed"]
+
+[node name="LevelEditor" type="Node2D"]
+script = ExtResource("1_ed")
+
+[node name="tile_0_0" type="ColorRect" parent="."]
+position = Vector2(12, 42)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_0_0" type="Label" parent="."]
+position = Vector2(36, 62)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_1_0" type="ColorRect" parent="."]
+position = Vector2(92, 42)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_1_0" type="Label" parent="."]
+position = Vector2(116, 62)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_2_0" type="ColorRect" parent="."]
+position = Vector2(172, 42)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_2_0" type="Label" parent="."]
+position = Vector2(196, 62)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_3_0" type="ColorRect" parent="."]
+position = Vector2(252, 42)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_3_0" type="Label" parent="."]
+position = Vector2(276, 62)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_4_0" type="ColorRect" parent="."]
+position = Vector2(332, 42)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_4_0" type="Label" parent="."]
+position = Vector2(356, 62)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_0_1" type="ColorRect" parent="."]
+position = Vector2(12, 122)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_0_1" type="Label" parent="."]
+position = Vector2(36, 142)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_1_1" type="ColorRect" parent="."]
+position = Vector2(92, 122)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_1_1" type="Label" parent="."]
+position = Vector2(116, 142)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_2_1" type="ColorRect" parent="."]
+position = Vector2(172, 122)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_2_1" type="Label" parent="."]
+position = Vector2(196, 142)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_3_1" type="ColorRect" parent="."]
+position = Vector2(252, 122)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_3_1" type="Label" parent="."]
+position = Vector2(276, 142)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_4_1" type="ColorRect" parent="."]
+position = Vector2(332, 122)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_4_1" type="Label" parent="."]
+position = Vector2(356, 142)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_0_2" type="ColorRect" parent="."]
+position = Vector2(12, 202)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_0_2" type="Label" parent="."]
+position = Vector2(36, 222)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_1_2" type="ColorRect" parent="."]
+position = Vector2(92, 202)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_1_2" type="Label" parent="."]
+position = Vector2(116, 222)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_2_2" type="ColorRect" parent="."]
+position = Vector2(172, 202)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_2_2" type="Label" parent="."]
+position = Vector2(196, 222)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_3_2" type="ColorRect" parent="."]
+position = Vector2(252, 202)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_3_2" type="Label" parent="."]
+position = Vector2(276, 222)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_4_2" type="ColorRect" parent="."]
+position = Vector2(332, 202)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_4_2" type="Label" parent="."]
+position = Vector2(356, 222)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_0_3" type="ColorRect" parent="."]
+position = Vector2(12, 282)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_0_3" type="Label" parent="."]
+position = Vector2(36, 302)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_1_3" type="ColorRect" parent="."]
+position = Vector2(92, 282)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_1_3" type="Label" parent="."]
+position = Vector2(116, 302)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_2_3" type="ColorRect" parent="."]
+position = Vector2(172, 282)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_2_3" type="Label" parent="."]
+position = Vector2(196, 302)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_3_3" type="ColorRect" parent="."]
+position = Vector2(252, 282)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_3_3" type="Label" parent="."]
+position = Vector2(276, 302)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_4_3" type="ColorRect" parent="."]
+position = Vector2(332, 282)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_4_3" type="Label" parent="."]
+position = Vector2(356, 302)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_0_4" type="ColorRect" parent="."]
+position = Vector2(12, 362)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_0_4" type="Label" parent="."]
+position = Vector2(36, 382)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_1_4" type="ColorRect" parent="."]
+position = Vector2(92, 362)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_1_4" type="Label" parent="."]
+position = Vector2(116, 382)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_2_4" type="ColorRect" parent="."]
+position = Vector2(172, 362)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_2_4" type="Label" parent="."]
+position = Vector2(196, 382)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_3_4" type="ColorRect" parent="."]
+position = Vector2(252, 362)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_3_4" type="Label" parent="."]
+position = Vector2(276, 382)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="tile_4_4" type="ColorRect" parent="."]
+position = Vector2(332, 362)
+size = Vector2(76, 76)
+color = Color(0.75, 0.75, 0.75, 1)
+
+[node name="lbl_4_4" type="Label" parent="."]
+position = Vector2(356, 382)
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = ""
+
+[node name="vline_0" type="ColorRect" parent="."]
+position = Vector2(10, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="vline_1" type="ColorRect" parent="."]
+position = Vector2(90, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="vline_2" type="ColorRect" parent="."]
+position = Vector2(170, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="vline_3" type="ColorRect" parent="."]
+position = Vector2(250, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="vline_4" type="ColorRect" parent="."]
+position = Vector2(330, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="vline_5" type="ColorRect" parent="."]
+position = Vector2(410, 40)
+size = Vector2(2, 400)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_0" type="ColorRect" parent="."]
+position = Vector2(10, 40)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_1" type="ColorRect" parent="."]
+position = Vector2(10, 120)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_2" type="ColorRect" parent="."]
+position = Vector2(10, 200)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_3" type="ColorRect" parent="."]
+position = Vector2(10, 280)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_4" type="ColorRect" parent="."]
+position = Vector2(10, 360)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="hline_5" type="ColorRect" parent="."]
+position = Vector2(10, 440)
+size = Vector2(400, 2)
+color = Color(0.3, 0.3, 0.3, 1)
+
+[node name="help" type="Label" parent="."]
+position = Vector2(10, 10)
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.6, 0.6, 0.6, 1)
+text = "左键数字 右键S/E/B  Tab切大小  F5导出  F6最优路径  R重置"

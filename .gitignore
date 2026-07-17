@@ -1,0 +1,17 @@
+# Godot
+.godot/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build outputs
+*.exe
+*.pck
+*.zip
+
+# Archives
+存档/
+
+# WorkBuddy
+.workbuddy/
